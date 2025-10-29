@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - LuxeShop</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">LuxeShop</a>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Collection</a></li>
+                <li><a href="#">New Arrivals</a></li>
+                <li><a href="#">Trending</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#" class="nav-icon">🔍</a>
+                <a href="#" class="nav-icon">👤</a>
+                <a href="#" class="nav-icon">
+                    🛒
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Section -->
+    <div class="product-container">
+        <div class="breadcrumb">
+            <a href="#">Home</a> / <a href="#">Category</a> / <span id="productName">Title</span>
+        </div>
+
+        <div class="product-wrapper">
+            <!-- Product Images -->
+            <div class="product-images">
+                <div class="main-image" id="mainImage">
+                    <img src="" alt="Product Image" id="mainImg">
+                </div>
+                <div class="thumbnail-container" id="thumbnails">
+                    <div class="thumbnail active">
+                        <img src="" alt="Thumbnail 1">
+                    </div>
+                    <div class="thumbnail">
+                        <img src="" alt="Thumbnail 2">
+                    </div>
+                    <div class="thumbnail" >
+                        <img src="" alt="Thumbnail 3">
+                    </div>
+                    <div class="thumbnail">
+                        <img src="" alt="Thumbnail 4">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Details -->
+            <div class="product-details">
+                <h1 class="product-title" id="productTitle">Title</h1>
+                
+                <div class="product-rating">
+                    <span class="stars" id="productRating">★★★★★</span>
+                    <span class="review-count" id="reviewCount">(247 reviews)</span>
+                </div>
+
+                <div class="price-section">
+                    <span class="product-price" id="productPrice">$0</span>
+                    <span class="original-price" id="originalPrice">$0</span>
+                    <span class="discount-badge" id="discountBadge">0% OFF</span>
+                </div>
+
+                <p class="product-description" id="productDescription">
+                    Experience premium audio quality with our flagship wireless headphones. Featuring active noise cancellation, 30-hour battery life, and exceptional comfort for all-day wear. Premium materials meet cutting-edge technology.
+                </p>
+
+                <div class="product-options">
+                    <div class="option-group">
+                        <label>Select Size:</label>
+                        <div class="size-options" id="sizeOptions">
+                            <button class="size-btn" onclick="selectSize(this)">S</button>
+                            <button class="size-btn selected" onclick="selectSize(this)">M</button>
+                            <button class="size-btn" onclick="selectSize(this)">L</button>
+                            <button class="size-btn" onclick="selectSize(this)">XL</button>
+                        </div>
+                    </div>
+
+                    <div class="option-group">
+                        <label>Choose Color:</label>
+                        <div class="color-options" id="colorOptions">
+                            <button class="color-btn selected" style="background: #000;" onclick="selectColor(this)"></button>
+                            <button class="color-btn" style="background: #fff; border-color: #ddd;" onclick="selectColor(this)"></button>
+                            <button class="color-btn" style="background: #667eea;" onclick="selectColor(this)"></button>
+                            <button class="color-btn" style="background: #ff6b6b;" onclick="selectColor(this)"></button>
+                            <button class="color-btn" style="background: #feca57;" onclick="selectColor(this)"></button>
+                        </div>
+                    </div>
+
+                    <div class="option-group">
+                        <label>Quantity:</label>
+                        <div class="quantity-selector">
+                            <button class="qty-btn" onclick="decreaseQty()">−</button>
+                            <input type="number" class="qty-input" value="1" min="1" id="quantity" readonly>
+                            <button class="qty-btn" onclick="increaseQty()">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="btn btn-primary" onclick="addToCart()">Add to Cart</button>
+                    <button class="btn btn-secondary" onclick="buyNow()">Buy Now</button>
+                </div>
+
+                <div class="product-meta">
+                    <div><strong>SKU:</strong> <span id="productSKU">WH-PRO-2024</span></div>
+                    <div><strong>Category:</strong> <span id="productCategory">Electronics, Audio</span></div>
+                    <div><strong>Tags:</strong> <span id="productTags">Wireless, Premium, Noise-Cancelling</span></div>
+                    <div><strong>Availability:</strong> <span id="productStock" style="color: #11998e; font-weight: 600;">In Stock</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>About LuxeShop</h3>
+                <ul>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press & Media</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Customer Care</h3>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns & Exchange</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Shop</h3>
+                <ul>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">Exclusive Deals</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">Pinterest</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 LuxeShop. All rights reserved. Crafted with passion.</p>
+        </div>
+    </footer>
+</body>
+</html>
